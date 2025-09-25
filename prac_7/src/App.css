@@ -1,0 +1,77 @@
+body, html, #root, .App {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #0a0a0a;
+}
+
+.menu-button {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -220px;
+  width: 220px;
+  height: 100%;
+  background-color: #cfe2ff;
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  transition: left 0.3s;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar-btn {
+  text-decoration: none;
+  color: #000;
+  background-color: #e0ecff;
+  margin: 10px 20px;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.sidebar-btn:hover {
+  background-color: #b6d4fe;
+}
+
+.content {
+  margin-left: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+.page {
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #001f3f;
+}
+
+p {
+  font-size: 1.2rem;
+}
